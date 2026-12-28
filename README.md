@@ -28,6 +28,7 @@
   <br />
   <a href="https://www.credly.com/badges/a60c4adf-99ca-48dd-8e39-963ed238c8ca/public_url"><img src="https://images.credly.com/images/b7716dcd-7fd1-4cb2-bcc8-23685f1bcdd8/blob" alt="AWS Certified AI Business Strategist Early Adopter" width="140" /></a>
   <a href="https://www.credly.com/badges/e06f9b02-3741-4f91-8676-1d3db1879bd6/public_url"><img src="https://images.credly.com/images/ed8c832e-b100-4ab8-8864-2fddb2e87b04/blob" alt="AWS Certified AI Business Strategist" width="140" /></a>
+  <a href="https://www.credly.com/badges/4ee4c726-dfff-4843-b24f-99e569fd227d/public_url"><img src="https://images.credly.com/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" alt="AWS Certified AI Practitioner" width="140" /></a>
   <a href="https://www.credly.com/badges/82ec33c8-0b0a-4c7d-b3c3-417b501f28b5/public_url"><img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" width="140" /></a>
   <a href="https://www.credly.com/badges/d94c32a4-e2ca-4a65-8f26-73f83bcace7c/public_url"><img src="https://images.credly.com/images/30816e43-2550-4e1c-be22-3f03c5573bb9/blob" alt="AWS Cloud Quest: Cloud Practitioner - Training Badge" width="140" /></a>
 </p>
